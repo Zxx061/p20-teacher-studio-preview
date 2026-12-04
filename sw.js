@@ -1,6 +1,6 @@
 /* global self, caches, fetch, URL */
 /* Production Static Preview Service Worker (HTTPS-only) */
-const CACHE_NAME = 'teacher-studio-v5-cache'
+const CACHE_NAME = 'teacher-studio-v51-cache'
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting())
@@ -24,15 +24,18 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request
   if (req.method !== 'GET') return
+  // Never intercept HTTP Range requests or P20A containers (Cache API rejects 206 Partial Content)
+  if (req.headers.has('range')) return
   const url = new URL(req.url)
   if (url.origin !== self.location.origin) return
+  if (url.pathname.endsWith('.p20a')) return
 
   // HTML navigations: Network-First so fresh releases always take effect immediately
   if (req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('/index.html')) {
     event.respondWith(
       fetch(req)
         .then((res) => {
-          if (res.ok) {
+          if (res.ok && res.status === 200) {
             const copy = res.clone()
             caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {})
           }
@@ -43,14 +46,14 @@ self.addEventListener('fetch', (event) => {
     return
   }
 
-  // Immutable hashed assets, zero-copy media illustrations, and audio: Cache-First
+  // Immutable hashed assets, zero-copy media illustrations, and loose audio: Cache-First
   if (url.pathname.includes('/assets/') || url.pathname.includes('/audio/')) {
     event.respondWith(
       caches.open(CACHE_NAME).then((cache) =>
         cache.match(req).then((cached) => {
           if (cached) return cached
           return fetch(req).then((res) => {
-            if (res.ok) cache.put(req, res.clone()).catch(() => {})
+            if (res.ok && res.status === 200) cache.put(req, res.clone()).catch(() => {})
             return res
           })
         })
@@ -59,14 +62,14 @@ self.addEventListener('fetch', (event) => {
     return
   }
 
-  // Compressed data micro-shards (.p20z): Stale-While-Revalidate
-  if (url.pathname.includes('/data/') && url.pathname.endsWith('.p20z')) {
+  // Compressed data micro-shards (.p20z / .p20s): Stale-While-Revalidate
+  if (url.pathname.includes('/data/') && (url.pathname.endsWith('.p20z') || url.pathname.endsWith('.p20s'))) {
     event.respondWith(
       caches.open(CACHE_NAME).then((cache) =>
         cache.match(req).then((cached) => {
           const networkPromise = fetch(req)
             .then((res) => {
-              if (res.ok) cache.put(req, res.clone()).catch(() => {})
+              if (res.ok && res.status === 200) cache.put(req, res.clone()).catch(() => {})
               return res
             })
             .catch(() => cached)

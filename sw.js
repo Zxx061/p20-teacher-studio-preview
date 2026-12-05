@@ -62,8 +62,14 @@ self.addEventListener('fetch', (event) => {
     return
   }
 
-  // Compressed data micro-shards (.p20z / .p20s): Stale-While-Revalidate
-  if (url.pathname.includes('/data/') && (url.pathname.endsWith('.p20z') || url.pathname.endsWith('.p20s'))) {
+  // Compressed data micro-shards (.p20z / .p20s / .p20lp + lesson-plans-index.json): Stale-While-Revalidate
+  if (
+    url.pathname.includes('/data/') &&
+    (url.pathname.endsWith('.p20z') ||
+      url.pathname.endsWith('.p20s') ||
+      url.pathname.endsWith('.p20lp') ||
+      url.pathname.endsWith('/lesson-plans-index.json'))
+  ) {
     event.respondWith(
       caches.open(CACHE_NAME).then((cache) =>
         cache.match(req).then((cached) => {

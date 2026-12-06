@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "lkw-textbook-index/1.0",
+  "generatedAt": "2026-12-06",
+  "mode": "trial",
+  "volumes": [
+    {
+      "volumeCode": "PEP-C-G1S1",
+      "subjectId": 1,
+      "grade": 1,
+      "semester": 1,
+      "title": "语文一年级上册（精选试读）",
+      "editionName": "人民教育出版社·统编版（2022课标）",
+      "status": "trial",
+      "pageCount": 6,
+      "printedPageOffset": 7,
+      "verifiedHotspotCount": 5,
+      "trialAllowedPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "volumeCode": "BNUP-M-G1S1",
+      "subjectId": 2,
+      "grade": 1,
+      "semester": 1,
+      "title": "数学一年级上册（精选试读）",
+      "editionName": "北京师范大学出版社·北师大版（第五版·2022课标）",
+      "status": "trial",
+      "pageCount": 6,
+      "printedPageOffset": 4,
+      "verifiedHotspotCount": 5,
+      "trialAllowedPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

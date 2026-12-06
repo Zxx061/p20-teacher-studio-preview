@@ -28,7 +28,12 @@ self.addEventListener('fetch', (event) => {
   if (req.headers.has('range')) return
   const url = new URL(req.url)
   if (url.origin !== self.location.origin) return
-  if (url.pathname.endsWith('.p20a')) return
+  if (
+    url.pathname.endsWith('.p20a') ||
+    url.pathname.endsWith('.p20tb') ||
+    url.pathname.endsWith('.lkwtb') ||
+    url.pathname.startsWith('/api/textbooks/')
+  ) return
 
   // HTML navigations: Network-First so fresh releases always take effect immediately
   if (req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('/index.html')) {

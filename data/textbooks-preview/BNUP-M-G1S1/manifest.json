@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "lkw-textbook/1.0",
+  "volumeCode": "BNUP-M-G1S1",
+  "subjectId": 2,
+  "grade": 1,
+  "semester": 1,
+  "title": "数学一年级上册",
+  "editionName": "北京师范大学出版社·北师大版（第五版·2022课标）",
+  "pageCount": 6,
+  "printedPageOffset": 4,
+  "aspectRatio": 0.7077,
+  "tocEntries": [
+    {
+      "unitCode": "BNUP-M-G1S1-U01",
+      "unitTitle": "我上学啦",
+      "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::我上学啦·可爱的校园",
+      "lessonTitle": "我上学啦·可爱的校园",
+      "startPdfPage": 2,
+      "endPdfPage": 3,
+      "startPrintedPage": 2
+    },
+    {
+      "unitCode": "BNUP-M-G1S1-U01",
+      "unitTitle": "我上学啦",
+      "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::认识新同学",
+      "lessonTitle": "认识新同学",
+      "startPdfPage": 4,
+      "endPdfPage": 5,
+      "startPrintedPage": 4
+    },
+    {
+      "unitCode": "BNUP-M-G1S1-U01",
+      "unitTitle": "我上学啦",
+      "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::我们的操场",
+      "lessonTitle": "我们的操场",
+      "startPdfPage": 6,
+      "endPdfPage": 6,
+      "startPrintedPage": 6
+    }
+  ],
+  "pages": [
+    {
+      "pdfPageNo": 1,
+      "printedPageNo": null,
+      "printedLabel": "封面",
+      "side": "single",
+      "width": 1087,
+      "height": 1536,
+      "pageKind": "cover",
+      "unitCode": null,
+      "lessonKey": null,
+      "lessonTitle": null,
+      "hotspots": []
+    },
+    {
+      "pdfPageNo": 2,
+      "printedPageNo": 2,
+      "printedLabel": "第 2 页",
+      "side": "left",
+      "width": 1087,
+      "height": 1536,
+      "pageKind": "lesson",
+      "unitCode": "BNUP-M-G1S1-U01",
+      "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::我上学啦·可爱的校园",
+      "lessonTitle": "我上学啦·可爱的校园",
+      "hotspots": [
+        {
+          "id": "BNUP-M-G1S1-P005-H01",
+          "kind": "math_example",
+          "label": "我上学啦·可爱的校园",
+          "rect": {
+            "x": 0.025,
+            "y": 0.035,
+            "w": 0.95,
+            "h": 0.9178
+          },
+          "primaryAction": {
+            "type": "math_lab",
+            "unitCode": "BNUP-M-G1S1-U01",
+            "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::我上学啦·可爱的校园",
+            "lessonTitle": "我上学啦·可爱的校园",
+            "labId": "tenframe",
+            "kpKeywords": [
+              "我上学啦·可爱的校园"
+            ],
+            "worksheetId": "daily_spiral",
+            "referenceNote": "支持聚光放大、互动教具叠放与同类变式精讲。"
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "pdfPageNo": 3,
+      "printedPageNo": 3,
+      "printedLabel": "第 3 页",
+      "side": "right",
+      "width": 1087,
+      "height": 1536,
+      "pageKind": "lesson",
+      "unitCode": "BNUP-M-G1S1-U01",
+      "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::我上学啦·可爱的校园",
+      "lessonTitle": "我上学啦·可爱的校园",
+      "hotspots": [
+        {
+          "id": "BNUP-M-G1S1-P006-H01",
+          "kind": "math_practice",
+          "label": "我上学啦·可爱的校园",
+          "rect": {
+            "x": 0.025,
+            "y": 0.035,
+            "w": 0.95,
+            "h": 0.9178
+          },
+          "primaryAction": {
+            "type": "variant_drill",
+            "unitCode": "BNUP-M-G1S1-U01",
+            "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::我上学啦·可爱的校园",
+            "lessonTitle": "我上学啦·可爱的校园",
+            "labId": "tenframe",
+            "kpKeywords": [
+              "我上学啦·可爱的校园"
+            ],
+            "worksheetId": "daily_spiral",
+            "referenceNote": "支持聚光放大、互动教具叠放与同类变式精讲。"
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "pdfPageNo": 4,
+      "printedPageNo": 4,
+      "printedLabel": "第 4 页",
+      "side": "left",
+      "width": 1087,
+      "height": 1536,
+      "pageKind": "lesson",
+      "unitCode": "BNUP-M-G1S1-U01",
+      "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::认识新同学",
+      "lessonTitle": "认识新同学",
+      "hotspots": [
+        {
+          "id": "BNUP-M-G1S1-P007-H01",
+          "kind": "math_example",
+          "label": "认识新同学",
+          "rect": {
+            "x": 0.025,
+            "y": 0.035,
+            "w": 0.95,
+            "h": 0.9178
+          },
+          "primaryAction": {
+            "type": "math_lab",
+            "unitCode": "BNUP-M-G1S1-U01",
+            "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::认识新同学",
+            "lessonTitle": "认识新同学",
+            "labId": "tenframe",
+            "kpKeywords": [
+              "认识新同学"
+            ],
+            "worksheetId": "daily_spiral",
+            "referenceNote": "支持聚光放大、互动教具叠放与同类变式精讲。"
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "pdfPageNo": 5,
+      "printedPageNo": 5,
+      "printedLabel": "第 5 页",
+      "side": "right",
+      "width": 1087,
+      "height": 1536,
+      "pageKind": "lesson",
+      "unitCode": "BNUP-M-G1S1-U01",
+      "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::认识新同学",
+      "lessonTitle": "认识新同学",
+      "hotspots": [
+        {
+          "id": "BNUP-M-G1S1-P008-H01",
+          "kind": "math_practice",
+          "label": "认识新同学",
+          "rect": {
+            "x": 0.025,
+            "y": 0.035,
+            "w": 0.95,
+            "h": 0.9178
+          },
+          "primaryAction": {
+            "type": "variant_drill",
+            "unitCode": "BNUP-M-G1S1-U01",
+            "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::认识新同学",
+            "lessonTitle": "认识新同学",
+            "labId": "tenframe",
+            "kpKeywords": [
+              "认识新同学"
+            ],
+            "worksheetId": "daily_spiral",
+            "referenceNote": "支持聚光放大、互动教具叠放与同类变式精讲。"
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "pdfPageNo": 6,
+      "printedPageNo": 6,
+      "printedLabel": "第 6 页",
+      "side": "left",
+      "width": 1087,
+      "height": 1536,
+      "pageKind": "lesson",
+      "unitCode": "BNUP-M-G1S1-U01",
+      "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::我们的操场",
+      "lessonTitle": "我们的操场",
+      "hotspots": [
+        {
+          "id": "BNUP-M-G1S1-P009-H01",
+          "kind": "math_example",
+          "label": "我们的操场",
+          "rect": {
+            "x": 0.025,
+            "y": 0.035,
+            "w": 0.95,
+            "h": 0.9178
+          },
+          "primaryAction": {
+            "type": "math_lab",
+            "unitCode": "BNUP-M-G1S1-U01",
+            "lessonKey": "BNUP-M-G1S1::BNUP-M-G1S1-U01::我们的操场",
+            "lessonTitle": "我们的操场",
+            "labId": "tenframe",
+            "kpKeywords": [
+              "我们的操场"
+            ],
+            "worksheetId": "daily_spiral",
+            "referenceNote": "支持聚光放大、互动教具叠放与同类变式精讲。"
+          },
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "isTrialPack": true,
+  "trialAllowedPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

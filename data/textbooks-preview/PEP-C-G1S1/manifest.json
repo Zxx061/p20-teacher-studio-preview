@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "lkw-textbook/1.0",
+  "volumeCode": "PEP-C-G1S1",
+  "subjectId": 1,
+  "grade": 1,
+  "semester": 1,
+  "title": "语文一年级上册",
+  "editionName": "人民教育出版社·统编版（2022课标）",
+  "pageCount": 6,
+  "printedPageOffset": 7,
+  "aspectRatio": 0.7078,
+  "tocEntries": [
+    {
+      "unitCode": "PEP-C-G1S1-U00",
+      "unitTitle": "入学教育与附录表",
+      "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我是中国人",
+      "lessonTitle": "我是中国人",
+      "startPdfPage": 2,
+      "endPdfPage": 3,
+      "startPrintedPage": 2
+    },
+    {
+      "unitCode": "PEP-C-G1S1-U00",
+      "unitTitle": "入学教育与附录表",
+      "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我爱我们的祖国",
+      "lessonTitle": "我爱我们的祖国",
+      "startPdfPage": 4,
+      "endPdfPage": 5,
+      "startPrintedPage": 4
+    },
+    {
+      "unitCode": "PEP-C-G1S1-U00",
+      "unitTitle": "入学教育与附录表",
+      "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我是小学生",
+      "lessonTitle": "我是小学生",
+      "startPdfPage": 6,
+      "endPdfPage": 6,
+      "startPrintedPage": 6
+    }
+  ],
+  "pages": [
+    {
+      "pdfPageNo": 1,
+      "printedPageNo": null,
+      "printedLabel": "封面",
+      "side": "single",
+      "width": 1274,
+      "height": 1800,
+      "pageKind": "cover",
+      "unitCode": null,
+      "lessonKey": null,
+      "lessonTitle": null,
+      "hotspots": []
+    },
+    {
+      "pdfPageNo": 2,
+      "printedPageNo": 2,
+      "printedLabel": "第 2 页",
+      "side": "left",
+      "width": 1274,
+      "height": 1800,
+      "pageKind": "lesson",
+      "unitCode": "PEP-C-G1S1-U00",
+      "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我是中国人",
+      "lessonTitle": "我是中国人",
+      "hotspots": [
+        {
+          "id": "PEP-C-G1S1-P008-H01",
+          "kind": "zh_text_body",
+          "label": "我是中国人",
+          "rect": {
+            "x": 0.025,
+            "y": 0.035,
+            "w": 0.95,
+            "h": 0.9178
+          },
+          "primaryAction": {
+            "type": "audio_read",
+            "unitCode": "PEP-C-G1S1-U00",
+            "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我是中国人",
+            "lessonTitle": "我是中国人",
+            "audioText": "我是中国人",
+            "worksheetId": "story_mountain",
+            "referenceNote": "《我是中国人》：支持聚光精讲、范读示范、逐字笔顺与双版教学设计联动。"
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "pdfPageNo": 3,
+      "printedPageNo": 3,
+      "printedLabel": "第 3 页",
+      "side": "right",
+      "width": 1274,
+      "height": 1800,
+      "pageKind": "lesson",
+      "unitCode": "PEP-C-G1S1-U00",
+      "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我是中国人",
+      "lessonTitle": "我是中国人",
+      "hotspots": [
+        {
+          "id": "PEP-C-G1S1-P009-H01",
+          "kind": "zh_text_body",
+          "label": "我是中国人",
+          "rect": {
+            "x": 0.025,
+            "y": 0.035,
+            "w": 0.95,
+            "h": 0.9178
+          },
+          "primaryAction": {
+            "type": "audio_read",
+            "unitCode": "PEP-C-G1S1-U00",
+            "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我是中国人",
+            "lessonTitle": "我是中国人",
+            "audioText": "我是中国人",
+            "worksheetId": "story_mountain",
+            "referenceNote": "《我是中国人》：支持聚光精讲、范读示范、逐字笔顺与双版教学设计联动。"
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "pdfPageNo": 4,
+      "printedPageNo": 4,
+      "printedLabel": "第 4 页",
+      "side": "left",
+      "width": 1274,
+      "height": 1800,
+      "pageKind": "lesson",
+      "unitCode": "PEP-C-G1S1-U00",
+      "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我爱我们的祖国",
+      "lessonTitle": "我爱我们的祖国",
+      "hotspots": [
+        {
+          "id": "PEP-C-G1S1-P010-H01",
+          "kind": "zh_text_body",
+          "label": "我爱我们的祖国",
+          "rect": {
+            "x": 0.025,
+            "y": 0.035,
+            "w": 0.95,
+            "h": 0.9178
+          },
+          "primaryAction": {
+            "type": "audio_read",
+            "unitCode": "PEP-C-G1S1-U00",
+            "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我爱我们的祖国",
+            "lessonTitle": "我爱我们的祖国",
+            "audioText": "我爱我们的祖国",
+            "worksheetId": "story_mountain",
+            "referenceNote": "《我爱我们的祖国》：支持聚光精讲、范读示范、逐字笔顺与双版教学设计联动。"
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "pdfPageNo": 5,
+      "printedPageNo": 5,
+      "printedLabel": "第 5 页",
+      "side": "right",
+      "width": 1274,
+      "height": 1800,
+      "pageKind": "lesson",
+      "unitCode": "PEP-C-G1S1-U00",
+      "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我爱我们的祖国",
+      "lessonTitle": "我爱我们的祖国",
+      "hotspots": [
+        {
+          "id": "PEP-C-G1S1-P011-H01",
+          "kind": "zh_text_body",
+          "label": "我爱我们的祖国",
+          "rect": {
+            "x": 0.025,
+            "y": 0.035,
+            "w": 0.95,
+            "h": 0.9178
+          },
+          "primaryAction": {
+            "type": "audio_read",
+            "unitCode": "PEP-C-G1S1-U00",
+            "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我爱我们的祖国",
+            "lessonTitle": "我爱我们的祖国",
+            "audioText": "我爱我们的祖国",
+            "worksheetId": "story_mountain",
+            "referenceNote": "《我爱我们的祖国》：支持聚光精讲、范读示范、逐字笔顺与双版教学设计联动。"
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "pdfPageNo": 6,
+      "printedPageNo": 6,
+      "printedLabel": "第 6 页",
+      "side": "left",
+      "width": 1274,
+      "height": 1800,
+      "pageKind": "lesson",
+      "unitCode": "PEP-C-G1S1-U00",
+      "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我是小学生",
+      "lessonTitle": "我是小学生",
+      "hotspots": [
+        {
+          "id": "PEP-C-G1S1-P012-H01",
+          "kind": "zh_text_body",
+          "label": "我是小学生",
+          "rect": {
+            "x": 0.0686,
+            "y": 0.0902,
+            "w": 0.9046,
+            "h": 0.8589
+          },
+          "primaryAction": {
+            "type": "audio_read",
+            "unitCode": "PEP-C-G1S1-U00",
+            "lessonKey": "PEP-C-G1S1::PEP-C-G1S1-U00::我是小学生",
+            "lessonTitle": "我是小学生",
+            "audioText": "我是小学生",
+            "worksheetId": "story_mountain",
+            "referenceNote": "《我是小学生》：支持聚光精讲、范读示范、逐字笔顺与双版教学设计联动。"
+          },
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "isTrialPack": true,
+  "trialAllowedPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}
